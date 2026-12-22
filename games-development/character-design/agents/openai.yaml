@@ -1,0 +1,14 @@
+interface:
+  display_name: Character Design
+  short_description: Build distinct playable characters and test roster balance
+  default_prompt: Use $character-design to create two contrasting playable characters
+    and compare their builds.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

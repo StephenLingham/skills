@@ -1,0 +1,14 @@
+interface:
+  display_name: Painterly 2D Game Art
+  short_description: Consistent painterly prompts for readable 2D game assets
+  default_prompt: Use $prompt-painterly-game-art to create a prompt for a front-facing
+    fantasy enemy in my established 2D art style.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

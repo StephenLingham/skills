@@ -1,0 +1,14 @@
+interface:
+  display_name: Game Retrospective
+  short_description: Review a game session and apply approved skill changes
+  default_prompt: Use $game-retrospective to review this session and propose improvements
+    for my approval.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

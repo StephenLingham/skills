@@ -1,0 +1,1 @@
+Godot 4.8 stable headless smoke checks on temporary copies. 15 2D and 40 3D profiles instantiated and cleaned up. The 3D layers test checked additive material assignments for CPU and GPU emitters and count/cleanup for concurrent groups up to 100 casts. No graphical or performance validation implied. Retest after modifying the bundled examples.

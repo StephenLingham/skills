@@ -1,0 +1,14 @@
+interface:
+  display_name: Game Art Style 4 Cartoon
+  short_description: Simple cartoon game assets with bold outlines and flat colours
+  default_prompt: Use $game-art-style-4-cartoon to create a 2D game asset matching
+    the bundled cartoon moodboard.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

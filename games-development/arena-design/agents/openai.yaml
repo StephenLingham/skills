@@ -1,0 +1,14 @@
+interface:
+  display_name: Arena Design
+  short_description: Design explorable arenas and test traversal routes
+  default_prompt: Use $arena-design to plan a 3D arena with competing routes and a
+    secret.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: Weapon Design
+  short_description: Prototype weapon behaviours and audit damage output
+  default_prompt: Use $weapon-design to design a weapon and compare its burst and
+    sustained damage.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

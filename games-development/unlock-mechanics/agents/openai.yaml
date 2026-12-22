@@ -1,0 +1,14 @@
+interface:
+  display_name: Unlock Mechanics
+  short_description: Plan and test quest, currency and milestone unlocks
+  default_prompt: Use $unlock-mechanics to design a progression path and test the
+    unlock rules.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

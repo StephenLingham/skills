@@ -1,0 +1,14 @@
+# Godot 4 import and playback
+Run the bundled examples on copies. Copy assets/godot to a new temporary LAB directory. Place the eight animated GLBs and two static weapon GLBs directly in LAB using the example names. Do not replace game settings with this fixture.
+
+    godot --headless --path LAB --import
+    godot --headless --path LAB --script res://verify.gd -- 2
+
+Require a zero exit code, zero failures, all ten model lines and no import, script or rendering errors. The verifier writes or replaces mage_actor.tscn in LAB. It instances the imported mage as a child, keeps game logic outside the GLB and tests action interruption and completion. It expects the bundled set. Adapt EXPECTED and locomotion names when using different assets. Use the generated wrapper in an existing lit test stage with a camera. Call set_moving(true) for Walk, play_action("Cast") for an interruptible action and cancel_action() for a return to locomotion. Verify actual contacts, grip and loop continuity visually. These are in-place examples with no damage, collision, AI or physics.
+
+For structural stress tests replace 2 with 10, 50, 100 then 500 where safe. This instantiates simultaneous mage wrappers and exercises their transitions. It cannot establish FPS or a device budget. For actual profiling use the project's camera, light and shadow settings, compare identical visible populations with idle and attacking actors, randomise playback offsets reproducibly, warm up and measure p95/p99 CPU, animation, GPU and memory. Recheck after changing LOD, shadow range or update cadence. Test offscreen re-entry and retain authoritative hit events.
+
+## Production handoff
+- Keep the GLB in the source directory, import it in a fresh editor session and inspect root scale, orientation, rest pose, imported bone names and material slots. Use BoneAttachment3D on the intended Grip bone. Verify blade clearance, muzzle origin and wrist alignment during rotation. Reimport after a mesh edit and verify wrapper overrides survive.
+- Derive looping settings from the manifest. For a richer locomotion graph use AnimationTree with one owning state machine, a speed or directional blend space and a filtered upper-body action. Match foot phases and synchronise cycle speed with travel. When the tree is active route transitions through it instead of also calling AnimationPlayer.play. For root motion pass the extracted delta to the motor once.
+- Keep the bundled short segmented rigs on custom profiles. For proper humanoids map bones via BoneMap and SkeletonProfileHumanoid, compare neutral pose, axes, hip height and bone lengths and correct them before retargeting. Validate foot and prop contact on both extremes of scale. Test with a second independent instance. Inspect the exported runtime clips, since rig authoring controls do not necessarily travel.

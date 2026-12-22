@@ -1,0 +1,51 @@
+# Game decision checklist
+Use as a coverage check. Select only applicable questions. Keep each choice independently answerable. Each prompt should tell the player-facing consequence. A compact reply like “1B, 2 custom 8 minutes, 3A” is sufficient. Never make the user decide irrelevant branches.
+## Resolve the root first
+- What is the hook and which reference experiences should it evoke or avoid? What should the player repeatedly decide? Audience, tone and desired challenge?
+- Prototype, playable vertical slice or release scope? Target platform, input, performance, engine and existing assets? Ask about multiplayer early. Only if relevant branch into party size, co-op versus competition, hosting, joining, persistence and disconnects.
+- For arena games explicitly resolve time per arena even when total run time is known. Example: “How long should one arena last? A 5 min for quick retries, B 10 min for a compact build, C 20 min for exploration, D custom or objective-based. I suggest B for a first slice because it allows a route choice without a long reset.” Recommend based on this game's hook. Do not assume a timer for unrelated genres.
+## Branch on the answers
+- Separate number and order of arenas per run, total active duration, menu and upgrade pauses, boss overtime, victory, death, restart, extraction, endless mode and suspend/resume. A 20-minute run could mean four 5-minute arenas or one 20-minute arena. Check travel and boss budgets. For objective-based games ask about soft pacing goals instead of forcing a timer.
+- Resolve 2D/3D, camera and perspective, movement abilities, targeting, manual versus automatic attacks, control complexity, character identity, starting kits, weapon slots, upgrade cadence, evolution and special interactions.
+- Resolve arena scale, landmarks, procedural variation, navigation and map visibility, route incentives, enemies, wave or continuous pressure, bosses, difficulty selection and adaptation. Five minutes may favour compact routes and early choices. Twenty may support optional quest chains, recovery windows and multiple power peaks. If duration changes revisit map traversal, XP, rewards, waves, bosses and quest feasibility.
+- Resolve rewards and economy. What resets, what persists, what is available immediately? Ask about luck, currency, shopping, quests, achievements, kill milestones, alternative unlock routes, permanent power versus sidegrades, secret frequency, humour, spoiler policy and possible hidden rewards. Skip prices if no currency. Avoid real-money features unless requested.
+- Resolve art direction, feedback, readable effects, audio style, UI, accessibility, content counts, asset sources, platform constraints and saves. Confirm first playable boundaries, deferred features, validation goals, acceptable automation effort and development budget. Distinguish developer-tunable details from design commitments.
+## Credit discipline
+Avoid browsing broad references during planning. Prefer a lightweight in-chat plan. Ask about expensive alternatives before exploring them. If a preference is genuinely unknown propose a reversible test with its cost and ask whether to include it. Never start that test before approval. Do not promise quantified savings.
+## Stress cases
+- “A short arena” still leaves the duration open. “Five-minute arenas, no shops” closes both decisions.
+- “Keep the last game's controls” imports controls only. “Game two” starts fresh.
+- “A 15-minute cap with four five-minute rounds” requires a tradeoff.
+- “Looks good except make it co-op” reopens network and shared progression questions before any build.
+
+## Economy and rewards
+Once the clock and core loop are known, resolve how frequently players should level, what is bought instead of earned automatically, what carries over, and how much surprise versus reliable progress they want. Ask only applicable design questions and leave numerical tuning to the approved specialists. Distinguish Economy review mode from in-game spending. A five-minute arena does not imply a five-minute run. Validate the time available for the first useful purchase and final meaningful upgrade.
+
+## Lobby and hub
+For recurring runs or a hub redesign, reuse decisions already made. Respect the question limit. Resolve the format first, then ask only material follow-ups in later rounds. Distinguish this from multiplayer matchmaking.
+- “How should players prepare for the next run? A. Fast menus, B. Walk around and talk to characters or use objects, C. A walkable hub with menu shortcuts, D. An illustrated scene with selectable locations, E. A settlement that grows over time, F. Direct replay with no hub, or your own approach?” Recommend menus for rapid retries or a hybrid for exploratory 3D when the extra scene work fits. For E clarify how players navigate.
+- When do players return (each arena, end of run, voluntary visits)? What survives each transition? Should they instantly replay the previous setup? For direct replay skip facility questions.
+- Which services belong in the first playable version (loadout, permanent upgrades, run selection, quests, training or others)? Where do purchases happen? Which services get shortcuts? For menus skip world-only decisions.
+- For physical hubs ask whether to reuse gameplay controls and camera. For character services resolve personality, optional dialogue and repeat visits. For persistent places ask what changes, what players customise and whether to include secrets or side quests. Distinguish functional changes from decoration.
+- Capture agreed retry and access goals, shortcuts, exclusions and outstanding choices for game-lobby-and-hub. Never infer approval from a preferred format.
+
+## Magic and effects
+Respect the interview limit. Ask only unanswered, material choices in separate rounds as needed. Skip magic for a game without luminous effects. Avoid asking the user to pick shader algorithms.
+- What should magic look like? Recommend soft, additive glowing particles for luminous spells given the user's preference. Alternatives include opaque graphic shapes, subdued natural effects or a custom treatment. Explain that bright layers may wash out in crowds. Ask separately whether the overall intensity should be subtle, punchy or extravagant.
+- If target platforms conflict, which takes priority, desktop quality or web and lower-end compatibility? Explain what would be simplified. Preserve an approved renderer unless the user agrees to a change.
+- For glow, should the effect also use bloom where available? Explain that a halo can be built into the effect. Ask separately if nearby surfaces should light up, which adds cost. Keep warnings readable without either feature.
+- Where relevant, should casts leave persistent marks, and are they decorative or gameplay zones? Should rarity or upgrades change the display? Offer changing shape or detail to preserve combat clarity.
+- Should players have a reduced particle setting or an intensity slider? Preserve readable warnings across settings. Confirm peak simultaneous effects, test device and preview scope when they affect cost.
+- Record selected or delegated answers, unresolved choices and exclusions. After approval route composition to game-vfx, emitter behaviour to particle-effects and custom materials to game-shaders through the master. Use existing presets where possible.
+
+## Blender models and motion
+Use for new 3D assets or a major art or motion change. Reuse decisions in this project. Ask only unresolved material questions within the existing round limit. Skip 2D-only projects, reuse-only work and unrelated fixes. Split dependent questions across rounds.
+- Identify the first representative asset, camera distance and intended output. Which look fits? Offer rounded low-poly, flat facets, hand-painted, cel-shaded, voxel, detailed or a custom direction. For a friendly fantasy brief suggest simple rounded forms, bright colours and expressive eyes. Confirm proportions and whether to omit mouths and noses when faces matter. Avoid silently applying this to every project.
+- Resolve detail and platform goals by asking how many models will be visible together and which device should handle the busiest scene. Ask about modular weapons, customisable outfits and necessary variants where they affect rig design.
+- Which assets stay static, move procedurally or need reusable skeletal clips? Skip motion questions for static props. For actors resolve priority actions, realism versus exaggeration, animation complexity and whether shared rigs or retargeting matter. Ask who controls displacement if authored movement would affect combat or controls. Offer in-place clips for a responsive arena prototype.
+- Use local Blender Python by default. Ask about external tools only when they would materially change production. Obtain explicit permission for uploads or paid generation. Resolve preview type, first playable asset count and whether the user wants to approve a sample before bulk work.
+- Record scope for game-3d-modelling and game-3d-animation. Asset preferences and preview choices never authorise starting development by themselves.
+
+### Artistic review for 3D production
+When the asset mix is known, explain the cost and ask only if the review scope remains open. “Should we keep the project mode for all assets, or use Thorough for player characters and bosses and Standard for ordinary enemies and props?” Recommend the split for polished hero assets when the extra renders and up to three revisions fit. Keep Standard the default. Never override a chosen mode, automatically escalate, or reopen an answered question. Respect explicit custom exceptions. Economy stays self-review.
+For new designs explain that inexpensive variations are compared before polishing one. Ask for desired reference images or use an approved project example if available. Resolve any hard style rules. When the user wants to choose a design, show the anonymous comparison and the critic's recommendation before final production. Otherwise let the assigned critic rank it. Record reference IDs, selection owner, applicable review modes, budget and material creative constraints. The interview itself generates no variants or reviews.

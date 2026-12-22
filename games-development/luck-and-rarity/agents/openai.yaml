@@ -1,0 +1,13 @@
+interface:
+  display_name: Luck and Rarity
+  short_description: Simulate loot odds, luck scaling and pity systems
+  default_prompt: Use $luck-and-rarity to audit rarity and reward streaks for my game.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

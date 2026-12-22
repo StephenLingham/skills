@@ -1,0 +1,13 @@
+interface:
+  display_name: Game UI
+  short_description: Design accessible HUDs, menus, maps and gamepad flows
+  default_prompt: Use $game-ui to audit my HUD and upgrade menu for readability.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

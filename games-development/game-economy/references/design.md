@@ -1,0 +1,23 @@
+# Shop and currency workflow
+
+## Establish the economy
+Ask which decisions spending should create. Track each currency in integer minor units, its owner, reset, cap, eligible sources, sinks, trade rates and retention on death. Use earned currency by default. Avoid additional wallets unless each solves a clear problem. Distinguish run money, XP thresholds and persistent unlocks.
+
+For each wallet reconcile opening + granted + refunded + converted in = closing + paid + converted out + overflow + expired. Death confiscation and unpicked loot are different. Log earned potential, actual collections and losses separately. Test conversion loops, discounts, item stacking and repeat acquisition. A buy → salvage → rebuy cycle should not create free income unless intentional and bounded.
+
+## Set prices in opportunities
+1. Overlay first upgrade, shop windows, milestone and boss on active arena time. At 30 collected/min, a 45-cost item takes 90 seconds before shop timing. A two-minute shop gap can dominate that estimate. Recompute for five versus twenty-minute rounds, different routes and early deaths.
+2. Compare wallet at entry with cheapest useful item and best affordable alternatives. Count no eligible offers separately from insufficient funds and voluntary saving. Reduce opening prices or add a deterministic fallback for stranded starters. If late spending becomes trivial, offer optional high-value decisions before escalating all costs.
+3. Choose whether price rises with wave, player purchases, item copies or permanent progress. Show the true final price. Define discount order, round once, choose minimum and ceiling, show the next reroll cost and disclose counter resets. Never let paused browsing change affordability silently.
+4. Check ability to save for a target amid small purchases. If an income upgrade costs 40 and adds 8 collected/minute its simple payback is five active minutes, ignoring survival and foregone damage. A final-minute offer needs another useful effect or should be filtered.
+5. Give luck-and-rarity eligible tables, progression-and-levelling matched income traces, unlock-mechanics durable claims, reward-psychology meaningful choices per minute and game-ui disabled reasons and confirmation flow. Keep one authoritative wallet and one grant path per transaction.
+
+## Probe
+Run python3 scripts/economy.py assets/sample.json --runs 500 --seed 1. The scenario defines one shop per income interval, prices plus a flat increase per elapsed wave, relative item weights, illustrative additive utility and a fixed reroll price. Each entry has one guaranteed displayed item and one possible replacement. All three policies see identical income and offer pairs. Buy takes any affordable item. Save reserves the wallet for utility at least target. Reroll replaces a below-target item once when affordable, then buys whatever fits. There is no preview of the replacement. Compare all policies at each income multiplier. Use a fresh output path if redirecting JSON.
+
+Check purchase timing, stranded visits, reroll spend, closing wealth and utility together. Zero-purchase runs are counted separately from the conditional first-buy mean. Per-policy differences are descriptive. The tool excludes future income effects, deaths, inventory, travel, free replacements, multiple slots and permanent unlock progression. Treat prices and weights as editable examples. Replay in-engine before tuning, especially if killing faster funds upgrades.
+
+## Godot handoff
+Use authored Resource definitions for immutable offer and currency data. A run-owned economy service manages mutable counters and balances. Snapshot legal offers from the loot service, with stable IDs and an offer revision. Give the UI preview data and route input through one purchase command. In a single authoritative transaction recheck offer version, inventory room, funds and currency, mark receipt ID and apply grant plus debit. Reject repeat commands without charging. Persist all affected state together before acknowledging a durable purchase. Reopen committed offers rather than rerolling on load. Trigger cosmetic feedback only after success. Use a separate shop RNG stream. Keep grants independent from UI refresh and sound callbacks.
+
+Run exact-cost, one-short, full inventory, stale offer, simultaneous purchase, controller-repeat, restart, interrupted save, empty reroll and invalid-price cases. In co-op specify shared or individual entitlement, concurrent requests, ownership after disconnect and who advances time. Release only after checking matched seeds and held-out routes by starter kit and difficulty.

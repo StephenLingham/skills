@@ -1,0 +1,9 @@
+{
+  "style": {"id": "solemn-arcane", "locale": "en-GB", "max_chars": 32, "forbidden": ["deluxe", "lol", "fridge magnets", "slushbucket"]},
+  "entries": [
+    {"id": "weapon.ice.1", "type": "weapon", "style": "solemn-arcane", "name": "Rimeglass Lance"},
+    {"id": "weapon.ice.2", "type": "weapon", "style": "solemn-arcane", "name": "Rimeglass Lance of Vespers"},
+    {"id": "boss.ice", "type": "boss", "style": "solemn-arcane", "name": "The Thawless Prior"},
+    {"id": "secret.bell", "type": "achievement", "style": "solemn-arcane", "name": "Silence Beneath the Bell"}
+  ]
+}

@@ -1,0 +1,14 @@
+interface:
+  display_name: Progression and Levelling
+  short_description: Tune XP curves, level timing and upgrade choices
+  default_prompt: Use $progression-and-levelling to design and test an XP curve for
+    my arena.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

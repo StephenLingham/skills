@@ -1,0 +1,4 @@
+interface:
+  display_name: "Godot Spell VFX"
+  short_description: "Create polished 3D and 2D Godot spell VFX"
+  default_prompt: "Use $godot-spell-vfx to design, implement and visually validate a procedural 3D or 2D spell effect in my Godot project."

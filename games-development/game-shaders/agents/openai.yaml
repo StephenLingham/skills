@@ -1,0 +1,14 @@
+interface:
+  display_name: Game Shaders
+  short_description: Design, adapt and verify Godot shaders and materials
+  default_prompt: Use $game-shaders to build an original procedural shield shader
+    for Godot.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

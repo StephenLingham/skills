@@ -1,0 +1,12 @@
+{
+  "candidate": "A",
+  "evidence_complete": false,
+  "mandatory_violations": [],
+  "scores": {
+    "brief_fit": [null, ""],
+    "readability": [null, ""],
+    "shape_pose": [null, ""],
+    "finish": [null, ""],
+    "appeal": [null, ""]
+  }
+}

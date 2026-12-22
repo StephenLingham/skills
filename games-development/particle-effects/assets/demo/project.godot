@@ -1,0 +1,7 @@
+config_version=5
+[application]
+config/name="Particle workbench"
+run/main_scene="res://preview.tscn"
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=540

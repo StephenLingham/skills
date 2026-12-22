@@ -1,0 +1,14 @@
+interface:
+  display_name: game-art-style-5-bastion
+  short_description: Painterly fantasy 2D assets using the Bastion mood board
+  default_prompt: Use $game-art-style-5-bastion to create a 2D game asset using its
+    bundled mood board.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

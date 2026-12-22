@@ -1,0 +1,5 @@
+config_version=5
+[application]
+config/name="Actor Import Lab"
+[rendering]
+renderer/rendering_method="gl_compatibility"

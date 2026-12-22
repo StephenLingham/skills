@@ -1,0 +1,14 @@
+interface:
+  display_name: Camera Design
+  short_description: Tune framing, tracking, collision and camera comfort
+  default_prompt: Use $camera-design to test camera follow and occlusion during fast
+    movement.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

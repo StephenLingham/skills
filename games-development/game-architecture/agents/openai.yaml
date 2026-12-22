@@ -1,0 +1,14 @@
+interface:
+  display_name: Game Architecture
+  short_description: Plan modular Godot systems and team handoffs
+  default_prompt: Use $game-architecture to design a modular Godot game with clear
+    ownership.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

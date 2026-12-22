@@ -1,0 +1,16 @@
+# Project brief
+- Review mode, approved budget, creator and critic roles, deliverable checks and correction limits
+- Mode, audience, theme, hook, references and original departures
+- Controls, movement speed, arena scale, combat loop, run duration, ending
+- Target hardware, frame budget, accessibility
+- Data contracts, units, stacking order, save version and seed streams
+- Stage | Owner | Files | Dependencies | Acceptance test | Result
+- Decisions, assumptions and deferred work
+- Single naming style, lexicon owner, catalogue location, prohibited patterns and examples
+- Active seconds, XP curve, spend and earning targets, reward pacing and player questions
+- Lobby (if applicable) | format, services, routes, controls, return timing, persistence, evolution, shortcuts, retry targets and exclusions
+- Reuse approved versions of interfaces, damage rules and visual guide. List only changed decisions and affected consumers.
+- Package | Accountable owner | Supporting skills | Skipped branches and reason | Inputs and blockers | Exclusive files | Creator and critic budget | Gate and evidence
+- Effects | approved glow and intensity, lit surfaces, persistence and upgrade cues, renderer, reduced mode, target load, reused presets, custom shader contracts and evidence
+- 3D pipeline | approved style and sample, mesh and attachment owners, scale, facing, skeleton, action markers, root policy, GLB imports, clip and crowd evidence
+- 3D art review | mode by asset, selection owner, references, blind ranking, visual scores, technical checks, revision evidence and remaining limits

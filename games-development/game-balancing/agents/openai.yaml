@@ -1,0 +1,14 @@
+interface:
+  display_name: Game Balancing
+  short_description: Compare matched trials and tune difficulty and builds
+  default_prompt: Use $game-balancing to compare two builds and propose a controlled
+    tuning change.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

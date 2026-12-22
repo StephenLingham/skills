@@ -1,0 +1,13 @@
+interface:
+  display_name: Game Naming
+  short_description: Keep names in one consistent voice across a game
+  default_prompt: Use $game-naming to choose one naming style and audit my game catalogue.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: Particle Effects
+  short_description: Build glowing particle systems and reusable presets
+  default_prompt: Use $particle-effects to create a glowing additive particle trail
+    in Godot.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

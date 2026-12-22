@@ -1,0 +1,5 @@
+v4 structural checks only
+demo3d: 40 profiles, 36 core shader files; all res:// paths resolved; shader braces balanced.
+demo: 15 profiles, 22 core shader files; all res:// paths resolved; shader braces balanced.
+All 65 previous file paths preserved.
+Godot not installed; no GDScript parser, shader compiler, rendered preview, or performance benchmark run. Native Trail3D and optional effects untested. External references not copied; verify exact license and version before reuse.

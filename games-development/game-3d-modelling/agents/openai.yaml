@@ -1,0 +1,14 @@
+interface:
+  display_name: 3D Model Creation
+  short_description: Turn numbered concepts into 3D game models
+  default_prompt: Use $game-3d-modelling to show numbered mage concepts, wait for
+    my choice, then create reference views and build the chosen mage for Godot.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,15 @@
+---
+name: automated-playtesting
+description: Build and run automated gameplay tests with seeded bot policies, telemetry, replay, regression scenarios and visual capture plans. Use for Godot 2D and 3D games, arena shooters, stuck bots, state divergence or reproducible QA batches.
+---
+## Implementation review
+For authorised implementation use creator-critic-loop under the project mode (default Standard). The top-level director assigns creator and independent critic unless Economy, then handles revisions and rechecks within the shared cap. When invoked directly act as director. Assigned workers only perform their role and never delegate. Planning, advice and read-only evaluation do not start a new loop. Report unavailable independent review explicitly.
+Review criterion: Inject an invalid or incomplete case, check failure reporting, seed replay and the distinction between bots and human evidence.
+
+# Run reproducible playtests
+Read references/research.md for method selection and references/design.md for the adapter, coverage, replay and recording. Run commands from this skill directory with fresh writable output paths outside the skill.
+1. Define a player task, initial conditions, failure oracle, budget, test matrix, excluded states and seed partition. Respect existing harnesses. Identify which tests need real input, target hardware or human feedback.
+2. Check the policy helper with godot --headless --script scripts/test.gd. For a synthetic open-plane demonstration run godot --headless --script scripts/demo.gd -- 100 3 then repeat at speed 5. Arguments are seed count and pursuer speed. Extract only lines starting with "ARENA " and strip that prefix for JSONL. Expect six rows per seed. This is a hand-stepped model with a fixed decision interval, no physics scene and a 20-second game deadline. Keep its fixture rows separate.
+3. For a real game integrate assets/bot.gd into the project's test path, routing decisions through normal controls. Validate available observations and cooldowns. Start with python3 scripts/batch.py /project /output/base.jsonl --bots explorer --count 1 then expand profiles, --builds, --difficulty, --start, --count and wall-clock --timeout. Start each scenario from isolated test storage. Check project support for --arena-test before launch. Never use player saves. If an adapter is missing, implement when in scope or report the limitation.
+4. Run python3 -B scripts/verify.py /output/base.jsonl optionally followed by a repeat file for exact outcome comparison. Each .logs folder includes commands, engine, case manifest, stdout and stderr. Missing completion hash means incomplete. Keep volatile values outside deterministic rows. A match does not establish tick-level determinism. Compare input and state traces separately. Preserve the earliest divergent tick. Log the project revision and environment alongside each batch.
+5. Minimise failures, rerun, add regression cases and report actual coverage including untested states. Send complete matched rows to game-balancing and raw anonymised evidence to game-critic. Keep functional, rendered, performance and human evidence distinct.

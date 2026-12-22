@@ -1,0 +1,14 @@
+interface:
+  display_name: Reward Psychology
+  short_description: Design satisfying rewards and evaluate player agency
+  default_prompt: Use $reward-psychology to audit my reward schedule for agency and
+    pacing.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

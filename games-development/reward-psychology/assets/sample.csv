@@ -1,0 +1,11 @@
+run,phase,seconds,event,options,distinct
+trial1,opening,0,start,0,0
+trial1,opening,12,pickup,0,0
+trial1,opening,24,offer,3,2
+trial1,opening,24,grant,0,0
+trial1,opening,29,grant,0,0
+trial1,opening,85,offer,3,1
+trial1,opening,90,end,0,0
+trial1,boss,90,start,0,0
+trial1,boss,95,pickup,0,0
+trial1,boss,120,end,0,0

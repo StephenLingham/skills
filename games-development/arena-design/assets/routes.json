@@ -1,0 +1,1 @@
+{"start":"camp","goals":["bell","vault","shrine","ledge"],"edges":[["camp","bell",75,0,""],["bell","vault",40,4,""],["vault","camp",85,0,""],["camp","shrine",55,3,""],["shrine","bell",35,0,""],["camp","ledge",30,1,"dash"],["ledge","vault",10,0,""]]}

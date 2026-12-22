@@ -1,0 +1,16 @@
+# Evidence for progression choices
+
+These are player-facing mechanics and design experiments. Store descriptions establish intended loops, not exact internal XP formulas. Recheck live builds before adopting specific values. Sample curves are original.
+
+## How does the player earn progress?
+- [Megabonk, developer description](https://store.steampowered.com/app/3405340/Megabonk/) connects kills to collectible XP, levels and variable-rarity choices. Separate XP generated, reachable, collected and spent toward levels. Compare a player circling the same pack with one chasing distant shrines. If the latter misses early choices, try a return trail or a catch-up pickup before discounting all thresholds.
+- [Brotato, developer description](https://store.steampowered.com/app/1942280/Brotato/) ties materials to both experience and between-wave shopping. [Historical patch 0.5.11c](https://store.steampowered.com/news/posts/?enddate=1665396188&feed=steam_community_announcements) added health on level-up and adjusted a character's XP per material. Treat those figures as historical. A shared pickup can amplify economic and combat advantages simultaneously. Compare XP-only, buying-power-only and combined variants. Check whether a missed wave creates a deficit on both axes.
+- [Diablo II, Blizzard's legacy experience rules](https://classic.battle.net/diablo2exp/basics/experience.shtml) scale XP by monster versus character level, with different regimes across player levels. As a design contrast, try a bonus for optional harder targets. Avoid penalising a weak build twice for surviving slowly. Compare XP per minute, survival and accessible alternatives before shipping a gap multiplier.
+
+## What does a level enable?
+- [Vampire Survivors, publisher's starter tips](https://store.steampowered.com/app/1794680/Vampire_Survivors/) recommends initially focusing upgrades. Investigate whether spreading upgrades produces a weak start. Compare time to first coherent attack for concentrated, mixed and unlucky offers, keeping earned levels equal. Rarity and build coherence can diverge.
+- [20 Minutes Till Dawn, developer description](https://store.steampowered.com/app/1966900/20_Minutes_Till_Dawn/) separates experience-driven upgrade choices and persistent rune investment. Run the same level curve on fresh and established saves. Compare cumulative kill speed, reach to first boss and quantity of viable offers. Permanent bonuses can accelerate later XP without changing any written cost.
+- [Vampire Survivors Emerald Diorama FAQ](https://poncle.games/emerald-diorama-faq) describes spontaneous techniques as another way weapons change. This DLC feature illustrates that a power spike need not coincide with a level-up. Test whether an emergent upgrade is legible, credited correctly and available without relying on opaque luck.
+
+## Implementation evidence
+Godot's [Resource documentation](https://docs.godotengine.org/en/stable/classes/class_resource.html) describes path-based caching. Keep the shared curve immutable and per-run XP in distinct instances. Its [pause documentation](https://docs.godotengine.org/en/stable/tutorials/scripting/pausing_games.html) describes scene pause and node processing. Test which clocks and listeners actually continue during an upgrade draft. Never infer a stopped game timer from an open overlay alone.

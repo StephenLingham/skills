@@ -1,0 +1,5 @@
+{
+  "minutes": 10,
+  "curve": {"base": 30, "step": 12, "quadratic": 0.6, "level_cap": 30},
+  "rates": [[0, 1.5], [60, 2], [180, 3], [420, 4]]
+}

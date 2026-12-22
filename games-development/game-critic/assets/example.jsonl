@@ -1,0 +1,3 @@
+{"issue":"charge-cue","reviewer":"readability","severity":"major","evidence":"synthetic clip A 00:12","observation":"Ground cue hidden behind particles on the left","test":"Replay at peak density with effects toggled","stance":"observed"}
+{"issue":"charge-cue","reviewer":"combat","severity":"minor","evidence":"synthetic clip B 00:08","observation":"Cue visible on the open floor","test":"Match camera and effect density","stance":"counterexample"}
+{"issue":"shrine-skip","reviewer":"exploration","severity":"minor","evidence":"synthetic route 2","observation":"Player may have missed the cue","test":"Ask for unaided recall after play","stance":"hypothesis"}

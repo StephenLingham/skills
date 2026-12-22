@@ -1,0 +1,18 @@
+# [Project] | Plan [revision] | Awaiting approval
+- Hook, audience, target platform and constraints
+- Review mode (proposed default Standard), selected or delegated, correction cap and total budget
+- One naming style, approved examples, excluded vocabulary and localisation constraints
+- First playable deliverables and exclusions
+- Arena duration × stages, total budget, clock rules and ending
+- Between runs (if relevant) | format, services and access, return and retry, persistence, evolution, access targets and exclusions
+- Movement, combat, camera, enemies, builds and rewards
+- XP and level pace, shop cadence, target purchasing choices and reward experience
+- World, exploration, secrets, economy, unlocks and persistence
+- Presentation, inputs, multiplayer if relevant and accessibility
+- User decisions | Delegated choices | Verified constraints
+- Dependencies, major risks and cheapest checks
+- Milestones, measurable acceptance tests and resource limits
+- Deferred work, remaining decisions and approval status
+- Effects where applicable | look, intensity, additive particles, bloom, surface lighting, persistence, upgrade cues, reduced mode, renderer, peak load and preview goals
+- 3D assets if relevant | shape and facial rules, camera scale, attachments, static or animated, clip list, rig reuse, movement authority, peak population, platform, tools and sample review
+- Artistic review if applicable | asset-specific mode exceptions, approved references, comparison budget, decision owner and visual acceptance criteria

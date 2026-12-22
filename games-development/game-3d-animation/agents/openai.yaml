@@ -1,0 +1,14 @@
+interface:
+  display_name: 3D Animation
+  short_description: Rig and animate Blender models for Godot games
+  default_prompt: Use $game-3d-animation to rig a character and test its animation
+    clips in Godot.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

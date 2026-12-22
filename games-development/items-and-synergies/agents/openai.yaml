@@ -1,0 +1,14 @@
+interface:
+  display_name: Items and Synergies
+  short_description: Design item interactions and measure build synergy
+  default_prompt: Use $items-and-synergies to test an item pair across boss and swarm
+    encounters.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

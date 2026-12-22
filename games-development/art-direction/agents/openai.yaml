@@ -1,0 +1,13 @@
+interface:
+  display_name: Art Direction
+  short_description: Define and review a consistent visual style
+  default_prompt: Use $art-direction to create a visual guide for my arena shooter.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

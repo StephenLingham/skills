@@ -1,0 +1,13 @@
+interface:
+  display_name: Player Movement
+  short_description: Tune responsive traversal, acceleration, jumps and dashes
+  default_prompt: Use $player-movement to design and test a responsive movement controller.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

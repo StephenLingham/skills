@@ -1,0 +1,14 @@
+interface:
+  display_name: Grill Me
+  short_description: Resolve game design decisions before development
+  default_prompt: Use $grill-me to interview me about my new game and wait for plan
+    approval.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,13 @@
+interface:
+  display_name: Game Economy
+  short_description: Model currency flows, prices and shop decisions
+  default_prompt: Use $game-economy to test shop affordability across different playstyles.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

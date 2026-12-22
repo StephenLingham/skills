@@ -1,0 +1,10 @@
+# Interactive offline review
+Run the generator from this specialist in a fresh Blender background session. Use trusted self-contained GLB inputs and choose a new output path. The script resets Blender data in its own process and refuses to overwrite the named HTML.
+
+    blender -b -t 2 --python-exit-code 1 -P scripts/viewer.py -- /path/hero.glb /path/review.html --compare /path/alternate.glb --fps 24
+
+Omit --compare for one asset. Open the HTML locally in a browser with JavaScript. No server, GPU or external scripts required. Drag or pinch to orbit and zoom. Switch background, wireframe and lighting, show bones on imported rigs, select a clip, pause and scrub. Gameplay gives a distant high-angle orthographic view. Fit resets the camera. Comparison shares the view controls, scales each asset to fit independently and allows independent clip choices. Compare contact poses by pausing both clips and dragging the sliders.
+
+The viewer imports the exported GLB and samples evaluated geometry and rig segments for each imported NLA track. Frames use 16-bit coordinates with linear interpolation. Sampling defaults to 24 frames per second and caps at 240 intervals per clip, with a four million sampled vertex budget per asset. Lower --fps for large files. Use separate exports for exceptionally long sequences. Only use fixed-topology meshes. The output contains extractable mesh and motion data, so share only approved content.
+
+Use this to check silhouette, geometric motion, timing, loops and attachments. It approximates colours with flat material factors and uses software triangle shading. Textures, smooth normals, transparency, animated materials, game shaders, lights and particles require actual engine checks. The viewer cannot certify frame time, exact real-world scale, retargeting, collision or renderer fidelity. Verify clip names and duration against the game import. Blender versions with different glTF animation import settings may omit NLA tracks. Treat missing tracks on an animated asset as a failed preview.

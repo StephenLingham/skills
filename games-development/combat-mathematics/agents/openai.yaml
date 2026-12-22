@@ -1,0 +1,13 @@
+interface:
+  display_name: Combat Mathematics
+  short_description: Define, calculate and verify combat rules
+  default_prompt: Use $combat-mathematics to audit damage, critical hits and mitigation.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: Storybook Fantasy Characters
+  short_description: Create characters using the bundled painterly mood board
+  default_prompt: Use $create-storybook-fantasy-characters to create a new fantasy
+    character using the bundled mood board and prompt.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

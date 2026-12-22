@@ -1,0 +1,14 @@
+interface:
+  display_name: Game Easter Eggs
+  short_description: Design playful secrets, achievements and hidden rewards
+  default_prompt: Use $game-easter-eggs to create discoverable secrets that fit my
+    game.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

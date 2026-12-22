@@ -1,0 +1,13 @@
+interface:
+  display_name: Game Audio
+  short_description: Design interactive sound, music and mix priorities
+  default_prompt: Use $game-audio to plan and test the mix for a crowded arena.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

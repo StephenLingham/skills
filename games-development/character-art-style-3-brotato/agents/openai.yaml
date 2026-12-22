@@ -1,0 +1,14 @@
+interface:
+  display_name: character-art-style-3-brotato
+  short_description: Bold cartoon human characters for 2D games
+  default_prompt: Use $character-art-style-3-brotato to create a human mage for a
+    2D game.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

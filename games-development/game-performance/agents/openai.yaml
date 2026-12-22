@@ -1,0 +1,14 @@
+interface:
+  display_name: Game Performance
+  short_description: Profile and optimise crowds, projectiles and frame times
+  default_prompt: Use $game-performance to identify the bottleneck and test a horde
+    optimisation.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

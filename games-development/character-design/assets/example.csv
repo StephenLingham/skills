@@ -1,0 +1,7 @@
+character,seed,arena,loadout,difficulty,policy,win
+Courier,1,ridge,reed,normal,explorer,1
+Keeper,1,ridge,reed,normal,explorer,0
+Courier,2,ridge,reed,normal,explorer,0
+Keeper,2,ridge,reed,normal,explorer,0
+Courier,1,crypt,reed,normal,explorer,0
+Keeper,1,crypt,reed,normal,explorer,1

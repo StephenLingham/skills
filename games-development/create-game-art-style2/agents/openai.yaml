@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Game Art Style 2"
+  short_description: "Painterly fantasy characters, enemies, and game assets"
+  default_prompt: "Use $create-game-art-style2 to create a transparent PNG of a forest enemy matching the bundled art reference."

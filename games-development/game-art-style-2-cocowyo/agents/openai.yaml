@@ -1,0 +1,14 @@
+interface:
+  display_name: game-art-style-2-cocowyo
+  short_description: Create cozy rounded game art with bold outlines
+  default_prompt: Use $game-art-style-2-cocowyo to create a standalone 2D game asset
+    with a transparent background.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

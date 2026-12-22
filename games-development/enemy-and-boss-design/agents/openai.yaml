@@ -1,0 +1,14 @@
+interface:
+  display_name: Enemy and Boss Design
+  short_description: Design enemy behaviours and test boss counterplay
+  default_prompt: Use $enemy-and-boss-design to design a boss and check its attack
+    timing.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: Automated Playtesting
+  short_description: Run seeded Godot bot tests and isolate regressions
+  default_prompt: Use $automated-playtesting to run reproducible bot trials and isolate
+    failures.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

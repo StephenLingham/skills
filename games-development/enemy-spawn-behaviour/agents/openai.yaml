@@ -1,0 +1,4 @@
+interface:
+  display_name: "Enemy Spawn Behaviour"
+  short_description: "Spawn rising enemy clumps ahead of player movement"
+  default_prompt: "Use $enemy-spawn-behaviour to make enemies rise in staggered clumps ahead of the player."

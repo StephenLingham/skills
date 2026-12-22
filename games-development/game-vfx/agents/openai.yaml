@@ -1,0 +1,13 @@
+interface:
+  display_name: Game VFX
+  short_description: Compose and test layered Godot spell effects
+  default_prompt: Use $game-vfx to design a layered magical projectile and impact.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

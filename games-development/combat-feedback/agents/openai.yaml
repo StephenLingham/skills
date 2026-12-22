@@ -1,0 +1,14 @@
+interface:
+  display_name: Combat Feedback
+  short_description: Tune impact, hit cues, readability and game feel
+  default_prompt: Use $combat-feedback to improve hit feedback while keeping threats
+    readable.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

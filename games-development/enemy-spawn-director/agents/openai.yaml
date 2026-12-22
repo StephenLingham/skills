@@ -1,0 +1,13 @@
+interface:
+  display_name: Enemy Spawn Director
+  short_description: Tune spawn patterns, waves and threat budgets
+  default_prompt: Use $enemy-spawn-director to test wave pressure and recovery windows.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

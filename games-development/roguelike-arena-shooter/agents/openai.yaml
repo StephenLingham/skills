@@ -1,0 +1,14 @@
+interface:
+  display_name: Roguelike Arena Shooter
+  short_description: Design, build and balance arena survival games
+  default_prompt: Use $roguelike-arena-shooter to prototype an original Godot arena
+    shooter and test its balance.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
